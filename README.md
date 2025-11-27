@@ -1,6 +1,6 @@
 # LoginSocketSystem
 
-![Login System](img/Screenshot 2025-11-27 121339.png)
+![Login System](img/Screenshot_2025-11-27_121339.png)
 
 **TCP/IP-based authentication and registration system** for Unreal Engine clients with a Java server backend and MySQL database.
 
